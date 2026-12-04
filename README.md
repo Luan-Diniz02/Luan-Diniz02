@@ -32,7 +32,7 @@ As a two-cycle **PIBIC/FAPESPA** researcher, I also lead the development of **Bi
 
 ### Selected Projects
 
-- **[Gym Saiyajin](https://github.com/Luan-Diniz02/Gym_Saiyajin)** — Offline-first Flutter workout tracker built with Clean Architecture, relational SQLite migrations (`v1 → v7`), Doze-immune background alarms, JSON/CSV interoperability, and 163 automated tests. ([Releases](https://github.com/Luan-Diniz02/Gym_Saiyajin/releases))
+- **[Gym Saiyajin](https://github.com/Luan-Diniz02/Gym_Saiyajin)** — Offline-first Flutter workout tracker built with Clean Architecture, relational SQLite migrations (`v1 → v7`), Doze-immune background alarms, JSON/CSV interoperability, and 163 automated tests. ([Releases](https://github.com/Luan-Diniz02/Gym_Saiyajin/releases) · [Docs](https://luan-diniz02.github.io/Gym_Saiyajin/))
 - **[Liga YGO Marabá](https://github.com/Luan-Diniz02/YGO-Tournament-Manager)** — Full-stack tournament management platform in Python (Flask) and MySQL/TiDB Cloud with layered Service architecture, analytical dashboards (Chart.js), CSRF protection, and Pytest coverage. ([Live Demo](https://ygo-tournament-manager.onrender.com/))
 - **BitBichos** — Cross-platform 3D educational game (Unity/C#, Android, Windows & Linux) for Computational Thinking aligned with BNCC, built with Data-Driven Design and Design Patterns, empirically evaluated with 342 students and published at SBC-EB 2026. ([Google Play](https://play.google.com/store/apps/details?id=com.PIBIC_Unifesspa.BitBichos) · [Itch.io](https://luan-diniz02.itch.io/bitbichos))
 
@@ -40,11 +40,11 @@ As a two-cycle **PIBIC/FAPESPA** researcher, I also lead the development of **Bi
 
 ### Academic & Community
 
-- **Publication (SBC-EB 2026):** *Desenvolvimento de um Jogo Educacional 3D Mobile para o Ensino de Pensamento Computacional no Ensino Fundamental I*
+- **Publication (SBC-EB 2026):** [*Desenvolvimento de um Jogo Educacional 3D Mobile para o Ensino de Pensamento Computacional no Ensino Fundamental I*](https://sol.sbc.org.br/index.php/sbceb/article/view/44391)
 - **Research & Teaching:** PIBIC/FAPESPA scholarship researcher (2024–2026), Unity workshop instructor (SAEC/UNIFESSPA), and Teaching Assistant in Data Structures (C) and Digital Electronics.
 
 ---
 
 ### Where to find me
 
-[LinkedIn](https://www.linkedin.com/in/luan-pereira-diniz) · [Lattes CV](https://lattes.cnpq.br/3245211639460277) · [luandiniz852@gmail.com](mailto:luandiniz852@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/luan-pereira-diniz) · [Lattes CV](https://lattes.cnpq.br/3245211639460277) · [ORCID](https://orcid.org/0009-0008-8549-9969) · [luandiniz852@gmail.com](mailto:luandiniz852@gmail.com)

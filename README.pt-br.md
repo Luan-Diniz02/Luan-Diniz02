@@ -32,7 +32,7 @@ Também fui bolsista **PIBIC/FAPESPA** por dois ciclos consecutivos e sou desenv
 
 ### Projetos em Destaque
 
-- **[Gym Saiyajin](https://github.com/Luan-Diniz02/Gym_Saiyajin)** — Aplicativo mobile offline-first em Flutter com Clean Architecture, migrações relacionais em SQLite (`v1 → v7`), alarmes exatos em background imunes ao Doze Mode, exportação JSON/CSV e 163 testes automatizados. ([Releases](https://github.com/Luan-Diniz02/Gym_Saiyajin/releases))
+- **[Gym Saiyajin](https://github.com/Luan-Diniz02/Gym_Saiyajin)** — Aplicativo mobile offline-first em Flutter com Clean Architecture, migrações relacionais em SQLite (`v1 → v7`), alarmes exatos em background imunes ao Doze Mode, exportação JSON/CSV e 163 testes automatizados. ([Releases](https://github.com/Luan-Diniz02/Gym_Saiyajin/releases) · [Docs](https://luan-diniz02.github.io/Gym_Saiyajin/))
 - **[Liga YGO Marabá](https://github.com/Luan-Diniz02/YGO-Tournament-Manager)** — Sistema web full-stack para gestão de torneios em Python (Flask) e MySQL/TiDB Cloud com arquitetura em camadas (Service Layer), dashboards analíticos (Chart.js), proteção CSRF e suíte de testes em Pytest. ([Demo](https://ygo-tournament-manager.onrender.com/))
 - **BitBichos** — Jogo educacional 3D multiplataforma (Unity/C#, Android, Windows e Linux) voltado ao Pensamento Computacional da BNCC, estruturado com Data-Driven Design e Design Patterns, avaliado empiricamente com 342 estudantes e publicado no SBC-EB 2026. ([Google Play](https://play.google.com/store/apps/details?id=com.PIBIC_Unifesspa.BitBichos) · [Itch.io](https://luan-diniz02.itch.io/bitbichos))
 
@@ -40,11 +40,11 @@ Também fui bolsista **PIBIC/FAPESPA** por dois ciclos consecutivos e sou desenv
 
 ### Pesquisa & Extensão
 
-- **Publicação (SBC-EB 2026):** *Desenvolvimento de um Jogo Educacional 3D Mobile para o Ensino de Pensamento Computacional no Ensino Fundamental I*
+- **Publicação (SBC-EB 2026):** [*Desenvolvimento de um Jogo Educacional 3D Mobile para o Ensino de Pensamento Computacional no Ensino Fundamental I*](https://sol.sbc.org.br/index.php/sbceb/article/view/44391)
 - **Pesquisa & Monitoria:** Bolsista de Iniciação Científica PIBIC/FAPESPA (2024–2026), instrutor de minicurso de Unity (SAEC/UNIFESSPA) e monitor em Estruturas de Dados (C) e Eletrônica Digital.
 
 ---
 
 ### Onde me encontrar
 
-[LinkedIn](https://www.linkedin.com/in/luan-pereira-diniz) · [Currículo Lattes](https://lattes.cnpq.br/3245211639460277) · [luandiniz852@gmail.com](mailto:luandiniz852@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/luan-pereira-diniz) · [Currículo Lattes](https://lattes.cnpq.br/3245211639460277) · [ORCID](https://orcid.org/0009-0008-8549-9969) · [luandiniz852@gmail.com](mailto:luandiniz852@gmail.com)
