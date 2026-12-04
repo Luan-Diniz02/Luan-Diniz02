@@ -1,0 +1,50 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Luan Pereira Diniz — Computer Engineering | Full-Stack, Back-end &amp; Mobile" src="./assets/banner-dark.svg" width="100%">
+</picture>
+
+<p align="right">
+  <strong>English</strong> · <a href="./README.pt-br.md">Português</a>
+</p>
+
+Computer Engineering senior at **UNIFESSPA** (GPA 9.39/10), focused on **Full-Stack**, **Back-end**, and **Mobile** software engineering.
+
+I enjoy building well-structured software — clean architecture, relational data modeling, SOLID principles, and automated tests that keep systems reliable from prototype to production.
+
+As a two-cycle **PIBIC/FAPESPA** researcher, I also lead the development of **BitBichos**, a cross-platform 3D educational game validated with 342 public-school students and published at **SBC-EB 2026**.
+
+---
+
+### Tools
+
+| Area | Stack |
+| :--- | :--- |
+| **Languages** | Python / TypeScript / JavaScript / Dart / C# / SQL / Java / C |
+| **Back-end** | Django (DRF) / Flask / RESTful APIs / Pytest |
+| **Front-end & Mobile** | Next.js / React / Tailwind CSS / Flutter (offline-first) |
+| **Databases** | PostgreSQL / MySQL / SQLite / Firebase |
+| **Game Dev & 3D** | Unity (C#, URP, Timeline) / Blender |
+| **Architecture** | SOLID / Clean Architecture / Design Patterns / Data-Driven Design |
+| **DevOps & Tools** | Docker / Git / GitHub / Cloudflare R2 / Postman / Android Studio |
+
+---
+
+### Selected Projects
+
+- **[Gym Saiyajin](https://github.com/Luan-Diniz02/Gym_Saiyajin)** — Offline-first Flutter workout tracker built with Clean Architecture, relational SQLite migrations (`v1 → v7`), Doze-immune background alarms, JSON/CSV interoperability, and 163 automated tests. ([Releases](https://github.com/Luan-Diniz02/Gym_Saiyajin/releases))
+- **[Liga YGO Marabá](https://github.com/Luan-Diniz02/YGO-Tournament-Manager)** — Full-stack tournament management platform in Python (Flask) and MySQL/TiDB Cloud with layered Service architecture, analytical dashboards (Chart.js), CSRF protection, and Pytest coverage. ([Live Demo](https://ygo-tournament-manager.onrender.com/))
+- **BitBichos** — Cross-platform 3D educational game (Unity/C#, Android, Windows & Linux) for Computational Thinking aligned with BNCC, built with Data-Driven Design and Design Patterns, empirically evaluated with 342 students and published at SBC-EB 2026. ([Google Play](https://play.google.com/store/apps/details?id=com.PIBIC_Unifesspa.BitBichos) · [Itch.io](https://luan-diniz02.itch.io/bitbichos))
+
+---
+
+### Academic & Community
+
+- **Publication (SBC-EB 2026):** *Desenvolvimento de um Jogo Educacional 3D Mobile para o Ensino de Pensamento Computacional no Ensino Fundamental I*
+- **Research & Teaching:** PIBIC/FAPESPA scholarship researcher (2024–2026), Unity workshop instructor (SAEC/UNIFESSPA), and Teaching Assistant in Data Structures (C) and Digital Electronics.
+
+---
+
+### Where to find me
+
+[LinkedIn](https://www.linkedin.com/in/luan-pereira-diniz) · [Lattes CV](https://lattes.cnpq.br/3245211639460277) · [luandiniz852@gmail.com](mailto:luandiniz852@gmail.com)

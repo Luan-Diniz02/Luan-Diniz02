@@ -1,0 +1,50 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Luan Pereira Diniz — Engenharia da Computação | Full-Stack, Back-end &amp; Mobile" src="./assets/banner-dark.svg" width="100%">
+</picture>
+
+<p align="right">
+  <a href="./README.md">English</a> · <strong>Português</strong>
+</p>
+
+Graduando em Engenharia da Computação pela **UNIFESSPA** (CRG 9.39/10), com foco em **Engenharia de Software**, **Back-end**, **Full-Stack** e **Mobile**.
+
+Gosto de construir software bem estruturado — arquitetura limpa, modelagem relacional, princípios SOLID e testes automatizados que garantem confiabilidade do protótipo à produção.
+
+Também fui bolsista **PIBIC/FAPESPA** por dois ciclos consecutivos e sou desenvolvedor principal do **BitBichos**, um jogo educacional 3D multiplataforma validado com 342 estudantes da rede pública e publicado no **SBC-EB 2026**.
+
+---
+
+### Ferramentas
+
+| Área | Stack |
+| :--- | :--- |
+| **Linguagens** | Python / TypeScript / JavaScript / Dart / C# / SQL / Java / C |
+| **Back-end** | Django (DRF) / Flask / APIs RESTful / Pytest |
+| **Front-end & Mobile** | Next.js / React / Tailwind CSS / Flutter (offline-first) |
+| **Bancos de Dados** | PostgreSQL / MySQL / SQLite / Firebase |
+| **Jogos & 3D** | Unity (C#, URP, Timeline) / Blender |
+| **Arquitetura** | SOLID / Clean Architecture / Design Patterns / Data-Driven Design |
+| **DevOps & Ferramentas** | Docker / Git / GitHub / Cloudflare R2 / Postman / Android Studio |
+
+---
+
+### Projetos em Destaque
+
+- **[Gym Saiyajin](https://github.com/Luan-Diniz02/Gym_Saiyajin)** — Aplicativo mobile offline-first em Flutter com Clean Architecture, migrações relacionais em SQLite (`v1 → v7`), alarmes exatos em background imunes ao Doze Mode, exportação JSON/CSV e 163 testes automatizados. ([Releases](https://github.com/Luan-Diniz02/Gym_Saiyajin/releases))
+- **[Liga YGO Marabá](https://github.com/Luan-Diniz02/YGO-Tournament-Manager)** — Sistema web full-stack para gestão de torneios em Python (Flask) e MySQL/TiDB Cloud com arquitetura em camadas (Service Layer), dashboards analíticos (Chart.js), proteção CSRF e suíte de testes em Pytest. ([Demo](https://ygo-tournament-manager.onrender.com/))
+- **BitBichos** — Jogo educacional 3D multiplataforma (Unity/C#, Android, Windows e Linux) voltado ao Pensamento Computacional da BNCC, estruturado com Data-Driven Design e Design Patterns, avaliado empiricamente com 342 estudantes e publicado no SBC-EB 2026. ([Google Play](https://play.google.com/store/apps/details?id=com.PIBIC_Unifesspa.BitBichos) · [Itch.io](https://luan-diniz02.itch.io/bitbichos))
+
+---
+
+### Pesquisa & Extensão
+
+- **Publicação (SBC-EB 2026):** *Desenvolvimento de um Jogo Educacional 3D Mobile para o Ensino de Pensamento Computacional no Ensino Fundamental I*
+- **Pesquisa & Monitoria:** Bolsista de Iniciação Científica PIBIC/FAPESPA (2024–2026), instrutor de minicurso de Unity (SAEC/UNIFESSPA) e monitor em Estruturas de Dados (C) e Eletrônica Digital.
+
+---
+
+### Onde me encontrar
+
+[LinkedIn](https://www.linkedin.com/in/luan-pereira-diniz) · [Currículo Lattes](https://lattes.cnpq.br/3245211639460277) · [luandiniz852@gmail.com](mailto:luandiniz852@gmail.com)
