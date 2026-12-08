@@ -33,7 +33,7 @@ Também fui bolsista **PIBIC/FAPESPA** por dois ciclos consecutivos e sou desenv
 ### Projetos em Destaque
 
 - **[Gym Saiyajin](https://github.com/Luan-Diniz02/Gym_Saiyajin)** — Aplicativo mobile offline-first em Flutter com Clean Architecture, migrações relacionais em SQLite (`v1 → v7`), alarmes exatos em background imunes ao Doze Mode, exportação JSON/CSV e 163 testes automatizados. ([Releases](https://github.com/Luan-Diniz02/Gym_Saiyajin/releases) · [Docs](https://luan-diniz02.github.io/Gym_Saiyajin/))
-- **[Liga YGO Marabá](https://github.com/Luan-Diniz02/YGO-Tournament-Manager)** — Sistema web full-stack para gestão de torneios em Python (Flask) e MySQL/TiDB Cloud com arquitetura em camadas (Service Layer), dashboards analíticos (Chart.js), proteção CSRF e suíte de testes em Pytest. ([Demo](https://ygo-tournament-manager.onrender.com/))
+- **[Liga YGO Marabá](https://github.com/Luan-Diniz02/YGO-Tournament-Manager)** — Plataforma web PWA full-stack em Python (Flask) e MySQL/TiDB Cloud para gestão de torneios com arquitetura em camadas (Service Layer), API REST v1, ranking por temporada, comparador Head-to-Head, exportação CSV/PNG, proteção CSRF e testes em Pytest. ([Demo](https://ygo-tournament-manager.onrender.com/))
 - **BitBichos** — Jogo educacional 3D multiplataforma (Unity/C#, Android, Windows e Linux) voltado ao Pensamento Computacional da BNCC, estruturado com Data-Driven Design e Design Patterns, avaliado empiricamente com 342 estudantes e publicado no SBC-EB 2026. ([Google Play](https://play.google.com/store/apps/details?id=com.PIBIC_Unifesspa.BitBichos) · [Itch.io](https://luan-diniz02.itch.io/bitbichos))
 
 ---

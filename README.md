@@ -33,7 +33,7 @@ As a two-cycle **PIBIC/FAPESPA** researcher, I also lead the development of **Bi
 ### Selected Projects
 
 - **[Gym Saiyajin](https://github.com/Luan-Diniz02/Gym_Saiyajin)** — Offline-first Flutter workout tracker built with Clean Architecture, relational SQLite migrations (`v1 → v7`), Doze-immune background alarms, JSON/CSV interoperability, and 163 automated tests. ([Releases](https://github.com/Luan-Diniz02/Gym_Saiyajin/releases) · [Docs](https://luan-diniz02.github.io/Gym_Saiyajin/))
-- **[Liga YGO Marabá](https://github.com/Luan-Diniz02/YGO-Tournament-Manager)** — Full-stack tournament management platform in Python (Flask) and MySQL/TiDB Cloud with layered Service architecture, analytical dashboards (Chart.js), CSRF protection, and Pytest coverage. ([Live Demo](https://ygo-tournament-manager.onrender.com/))
+- **[Liga YGO Marabá](https://github.com/Luan-Diniz02/YGO-Tournament-Manager)** — Full-stack PWA tournament management platform in Python (Flask) and MySQL/TiDB Cloud with layered Service architecture, REST API v1, seasonal rankings, Head-to-Head comparator, CSV/PNG exports, CSRF protection, and Pytest coverage. ([Live Demo](https://ygo-tournament-manager.onrender.com/))
 - **BitBichos** — Cross-platform 3D educational game (Unity/C#, Android, Windows & Linux) for Computational Thinking aligned with BNCC, built with Data-Driven Design and Design Patterns, empirically evaluated with 342 students and published at SBC-EB 2026. ([Google Play](https://play.google.com/store/apps/details?id=com.PIBIC_Unifesspa.BitBichos) · [Itch.io](https://luan-diniz02.itch.io/bitbichos))
 
 ---
